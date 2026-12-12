@@ -48,6 +48,12 @@
     display: inline-block; margin-top: .7em; font-size: 1.15em; font-weight: bold;
     background: var(--c); color: #fff; border-radius: 999px; padding: .3em 1.1em;
   }
+  .intro-anim { --c: #f0c14a; }
+  .intro-anim h2 a::after { content: none; }
+  .intro-anim video {
+    display: block; width: 100%; height: auto; margin: .5em auto 0;
+    border-radius: 18px; background: #1b1430;
+  }
   footer { text-align: center; font-size: 1.05em; margin-top: 1.5em; color: #7a6a88; }
   /* Bilingual: every Chinese line has its English line directly below */
   .zh, .en-line { display: block; }
@@ -67,6 +73,13 @@
   <p class="intro"><span class="zh">幫助二至四歲小朋友提升語言認知及專注力嘅小遊戲樂園</span><span class="en-line" lang="en">A playground of little games that help 2- to 4-year-olds build language, understanding and focus</span></p>
   <p class="hello"><span class="zh">小朋友，今日想玩邊個遊戲呀？叫爸爸媽媽幫你撳一下，就可以開始玩喇！</span><span class="en-line" lang="en">Hi little one, which game do you want to play today? Ask Mummy or Daddy to tap it for you, and off you go!</span></p>
 </header>
+
+<div class="card intro-anim">
+  <h2><a href="star-introduces-himself.mp4">星星介紹自己</a></h2>
+  <video controls playsinline preload="metadata" poster="star-introduces-himself.jpg" aria-label="星星介紹自己">
+    <source src="star-introduces-himself.mp4" type="video/mp4">
+  </video>
+</div>
 
 <div class="card music">
   <span class="emoji" aria-hidden="true">🎵🐰🌸</span>
